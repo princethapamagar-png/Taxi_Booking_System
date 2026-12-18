@@ -1,0 +1,5 @@
+{"booking_id": "B-D33A84E8", "customer_id": "C-82350311", "pickup": "kritipur", "dropoff": "hattiban", "date": "2026-12-09", "time": "07:12", "duration_minutes": 7, "status": "Cancelled", "driver_id": "D-001"}
+{"booking_id": "B-1A4557C0", "customer_id": "C-82350311", "pickup": "bhaktapur", "dropoff": "nakhipot", "date": "2026-12-09", "time": "05:10", "duration_minutes": 7, "status": "Assigned", "driver_id": "D-001"}
+{"booking_id": "B-902E6595", "customer_id": "C-82350311", "pickup": "nakjipot", "dropoff": "gwarko", "date": "2026-12-09", "time": "10:00", "duration_minutes": 60, "status": "Assigned", "driver_id": "D-001"}
+{"booking_id": "B-C530C8EA", "customer_id": "C-82350311", "pickup": "dharan", "dropoff": "jhapa", "date": "2026-12-09", "time": "10:30", "duration_minutes": 60, "status": "Pending", "driver_id": null}
+{"booking_id": "B-6FC1EA23", "customer_id": "C-82350311", "pickup": "hattiban", "dropoff": "lubu", "date": "2026-12-10", "time": "10:45", "duration_minutes": 20, "status": "Pending", "driver_id": null}

@@ -1,0 +1,2 @@
+{"user_id": "C-82350311", "username": "Ram", "password_hash": "5b1d5dd29b0045e8d8293415b1bd94c3a4b56dfd132a4c50631713f8b686a823", "role": "customer", "name": "ram", "address": "nakhipot", "phone": "987646569", "email": "ram@gmail.com"}
+{"user_id": "C-1BC1EB51", "username": "Sam", "password_hash": "e3e9fc033c2647b79bac54f75d0965c0715c6856e662fd02da8742100e5cda22", "role": "customer", "name": "sam", "address": "lalitpur", "phone": "9786737897", "email": "sam@gmail.com"}

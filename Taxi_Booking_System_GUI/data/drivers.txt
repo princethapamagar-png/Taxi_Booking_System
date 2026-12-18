@@ -1,0 +1,2 @@
+{"user_id": "D-001", "username": "driver1", "password_hash": "4688a2b541f64ebbf694394e163b810c451a389974eebde3f65f0a6f5d5fad96", "role": "driver", "name": "Demo Driver", "phone": "9800000000"}
+{"user_id": "D-52908DFF", "username": "Haris", "password_hash": "45323e344e0d4ef08fb13c2ab2a7ee09a4d57d60bda330f6162b8043a6efb77c", "role": "driver", "name": "Hari", "phone": "9767857649"}
